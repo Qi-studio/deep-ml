@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:48:43.585Z",
+  "generated_at": "2026-12-03T05:48:46.803Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -130,6 +130,32 @@
       "last_pushed_at": "2026-11-23T23:30:24.990Z",
       "language": "python",
       "lines": 32
+    },
+    "problem:227": {
+      "kind": "problem",
+      "id": "227",
+      "title": "Knowledge Distillation Loss",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/227",
+      "path": "problems/0227-knowledge-distillation-loss",
+      "first_solved_at": "2026-11-24T06:40:26.749Z",
+      "last_pushed_at": "2026-11-24T06:40:26.749Z",
+      "language": "python",
+      "lines": 23
+    },
+    "problem:151": {
+      "kind": "problem",
+      "id": "151",
+      "title": "Dropout Layer",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/151",
+      "path": "problems/0151-dropout-layer",
+      "first_solved_at": "2026-11-24T07:45:51.372Z",
+      "last_pushed_at": "2026-11-24T07:45:51.372Z",
+      "language": "python",
+      "lines": 44
     }
   }
 }
