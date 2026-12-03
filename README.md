@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**17** solved · 17 problems · 0 labs · 0 math · 0 intuition
+**18** solved · 18 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -20,6 +20,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Sigmoid Activation Function Understanding](https://www.deep-ml.com/problems/22) | easy | 2026-11-22 | [solution](problems/0022-sigmoid-activation-function-understanding) |
 | [Single Neuron](https://www.deep-ml.com/problems/24) | easy | 2026-11-22 | [solution](problems/0024-single-neuron) |
 | [Softmax Activation Function Implementation ](https://www.deep-ml.com/problems/23) | easy | 2026-11-22 | [solution](problems/0023-softmax-activation-function-implementation) |
+| [Average Gradients Across Replicas (DDP All-Reduce)](https://www.deep-ml.com/problems/1350) | medium | 2026-12-03 | [solution](problems/1350-average-gradients-across-replicas-ddp-all-reduce) |
 | [Build Scaled Dot-Product Attention](https://www.deep-ml.com/problems/490) | medium | 2026-11-24 | [solution](problems/0490-build-scaled-dot-product-attention) |
 | [Dropout Layer](https://www.deep-ml.com/problems/151) | medium | 2026-11-24 | [solution](problems/0151-dropout-layer) |
 | [Knowledge Distillation Loss](https://www.deep-ml.com/problems/227) | medium | 2026-11-24 | [solution](problems/0227-knowledge-distillation-loss) |
