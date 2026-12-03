@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:42:59.792Z",
+  "generated_at": "2026-12-03T06:48:39.165Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -169,6 +169,19 @@
       "last_pushed_at": "2026-12-03T06:42:58.779Z",
       "language": "python",
       "lines": 59
+    },
+    "problem:114": {
+      "kind": "problem",
+      "id": "114",
+      "title": "Implement Global Average Pooling",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/114",
+      "path": "problems/0114-implement-global-average-pooling",
+      "first_solved_at": "2026-12-03T06:48:38.379Z",
+      "last_pushed_at": "2026-12-03T06:48:38.379Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
