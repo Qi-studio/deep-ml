@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**12** solved · 12 problems · 0 labs · 0 math · 0 intuition
+**13** solved · 13 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -24,6 +24,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Mixture of Experts Load Balancing Loss](https://www.deep-ml.com/problems/389) | medium | 2026-11-24 | [solution](problems/0389-mixture-of-experts-load-balancing-loss) |
 | [Sparse MoE Top-K Routing](https://www.deep-ml.com/problems/229) | medium | 2026-11-23 | [solution](problems/0229-sparse-moe-top-k-routing) |
 | [Temperature Decay Scheduler](https://www.deep-ml.com/problems/231) | medium | 2026-11-24 | [solution](problems/0231-temperature-decay-scheduler) |
+| [Implement Multi-Head Attention](https://www.deep-ml.com/problems/94) | hard | 2026-12-03 | [solution](problems/0094-implement-multi-head-attention) |
 
 ---
 
