@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:13:30.010Z",
+  "generated_at": "2026-12-04T19:53:33.225Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -245,6 +245,19 @@
       "path": "problems/0384-contrastive-loss-infonce-simclr-style",
       "first_solved_at": "2026-12-04T19:13:26.831Z",
       "last_pushed_at": "2026-12-04T19:13:26.831Z",
+      "language": "python",
+      "lines": 34
+    },
+    "problem:369": {
+      "kind": "problem",
+      "id": "369",
+      "title": "Implement Xavier/Glorot Weight Initialization",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/369",
+      "path": "problems/0369-implement-xavier-glorot-weight-initialization",
+      "first_solved_at": "2026-12-04T19:53:32.254Z",
+      "last_pushed_at": "2026-12-04T19:53:32.254Z",
       "language": "python",
       "lines": 34
     }
