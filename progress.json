@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:53:33.225Z",
+  "generated_at": "2026-12-04T22:41:55.670Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -260,6 +260,19 @@
       "last_pushed_at": "2026-12-04T19:53:32.254Z",
       "language": "python",
       "lines": 34
+    },
+    "problem:297": {
+      "kind": "problem",
+      "id": "297",
+      "title": "Implement Request Batching for Inference",
+      "difficulty": "medium",
+      "category": "MLOps",
+      "url": "https://www.deep-ml.com/problems/297",
+      "path": "problems/0297-implement-request-batching-for-inference",
+      "first_solved_at": "2026-12-04T22:41:53.014Z",
+      "last_pushed_at": "2026-12-04T22:41:53.014Z",
+      "language": "python",
+      "lines": 40
     }
   }
 }
