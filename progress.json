@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:02:14.725Z",
+  "generated_at": "2026-12-05T23:59:00.462Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -284,6 +284,19 @@
       "path": "problems/0457-implement-attention-sink-detection",
       "first_solved_at": "2026-12-05T01:02:14.010Z",
       "last_pushed_at": "2026-12-05T01:02:14.010Z",
+      "language": "python",
+      "lines": 26
+    },
+    "problem:233": {
+      "kind": "problem",
+      "id": "233",
+      "title": "Inference Head Pruning for Transformers",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/233",
+      "path": "problems/0233-inference-head-pruning-for-transformers",
+      "first_solved_at": "2026-12-05T23:58:59.754Z",
+      "last_pushed_at": "2026-12-05T23:58:59.754Z",
       "language": "python",
       "lines": 26
     }
