@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:59:00.462Z",
+  "generated_at": "2026-12-06T22:40:45.598Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -299,6 +299,19 @@
       "last_pushed_at": "2026-12-05T23:58:59.754Z",
       "language": "python",
       "lines": 26
+    },
+    "problem:407": {
+      "kind": "problem",
+      "id": "407",
+      "title": "QK-Norm (Query-Key Normalization)",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/407",
+      "path": "problems/0407-qk-norm-query-key-normalization",
+      "first_solved_at": "2026-12-06T22:40:45.034Z",
+      "last_pushed_at": "2026-12-06T22:40:45.034Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
