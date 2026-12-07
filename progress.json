@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:40:45.598Z",
+  "generated_at": "2026-12-07T19:26:17.189Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -312,6 +312,19 @@
       "last_pushed_at": "2026-12-06T22:40:45.034Z",
       "language": "python",
       "lines": 28
+    },
+    "problem:1053": {
+      "kind": "problem",
+      "id": "1053",
+      "title": "Sliding Window KV Cache Truncation",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1053",
+      "path": "problems/1053-sliding-window-kv-cache-truncation",
+      "first_solved_at": "2026-12-07T19:26:16.393Z",
+      "last_pushed_at": "2026-12-07T19:26:16.393Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }

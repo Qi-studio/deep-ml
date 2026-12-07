@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**24** solved · 24 problems · 0 labs · 0 math · 0 intuition
+**25** solved · 25 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -33,6 +33,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Mixture of Experts Load Balancing Loss](https://www.deep-ml.com/problems/389) | medium | 2026-11-24 | [solution](problems/0389-mixture-of-experts-load-balancing-loss) |
 | [QK-Norm (Query-Key Normalization)](https://www.deep-ml.com/problems/407) | medium | 2026-12-06 | [solution](problems/0407-qk-norm-query-key-normalization) |
 | [Simulate DDP All-Reduce Gradient Averaging](https://www.deep-ml.com/problems/1027) | medium | 2026-12-03 | [solution](problems/1027-simulate-ddp-all-reduce-gradient-averaging) |
+| [Sliding Window KV Cache Truncation](https://www.deep-ml.com/problems/1053) | medium | 2026-12-07 | [solution](problems/1053-sliding-window-kv-cache-truncation) |
 | [Sparse MoE Top-K Routing](https://www.deep-ml.com/problems/229) | medium | 2026-11-23 | [solution](problems/0229-sparse-moe-top-k-routing) |
 | [Temperature Decay Scheduler](https://www.deep-ml.com/problems/231) | medium | 2026-11-24 | [solution](problems/0231-temperature-decay-scheduler) |
 | [Implement Multi-Head Attention](https://www.deep-ml.com/problems/94) | hard | 2026-12-03 | [solution](problems/0094-implement-multi-head-attention) |
