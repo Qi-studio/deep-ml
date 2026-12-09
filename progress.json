@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:26:17.189Z",
+  "generated_at": "2026-12-09T07:49:56.293Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -325,6 +325,19 @@
       "last_pushed_at": "2026-12-07T19:26:16.393Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:2677": {
+      "kind": "problem",
+      "id": "2677",
+      "title": "The DiT Block: Adaptive Layer Norm With Zero-Initialised Residual Scales (adaLN-Zero)",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2677",
+      "path": "problems/2677-the-dit-block-adaptive-layer-norm-with-zero-initialised-residual-scales-adaln-zero",
+      "first_solved_at": "2026-12-09T07:49:54.784Z",
+      "last_pushed_at": "2026-12-09T07:49:54.784Z",
+      "language": "python",
+      "lines": 45
     }
   }
 }
