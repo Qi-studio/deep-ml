@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**27** solved · 27 problems · 0 labs · 0 math · 0 intuition
+**28** solved · 28 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -31,6 +31,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Inference Head Pruning for Transformers](https://www.deep-ml.com/problems/233) | medium | 2026-12-05 | [solution](problems/0233-inference-head-pruning-for-transformers) |
 | [Knowledge Distillation Loss](https://www.deep-ml.com/problems/227) | medium | 2026-11-24 | [solution](problems/0227-knowledge-distillation-loss) |
 | [LoRA: Low-Rank Adaptation Forward Pass](https://www.deep-ml.com/problems/222) | medium | 2026-11-23 | [solution](problems/0222-lora-low-rank-adaptation-forward-pass) |
+| [Mixed-Precision Forward with `autocast`](https://www.deep-ml.com/problems/911) | medium | 2026-12-12 | [solution](problems/0911-mixed-precision-forward-with-autocast) |
 | [Mixture of Experts Load Balancing Loss](https://www.deep-ml.com/problems/389) | medium | 2026-11-24 | [solution](problems/0389-mixture-of-experts-load-balancing-loss) |
 | [QK-Norm (Query-Key Normalization)](https://www.deep-ml.com/problems/407) | medium | 2026-12-06 | [solution](problems/0407-qk-norm-query-key-normalization) |
 | [Simulate DDP All-Reduce Gradient Averaging](https://www.deep-ml.com/problems/1027) | medium | 2026-12-03 | [solution](problems/1027-simulate-ddp-all-reduce-gradient-averaging) |
