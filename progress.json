@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T01:07:00.061Z",
+  "generated_at": "2026-12-13T22:53:10.219Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -403,6 +403,19 @@
       "last_pushed_at": "2026-12-13T01:06:59.445Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:1340": {
+      "kind": "problem",
+      "id": "1340",
+      "title": "Capture Activations with Forward Hooks",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1340",
+      "path": "problems/1340-capture-activations-with-forward-hooks",
+      "first_solved_at": "2026-12-13T22:53:09.415Z",
+      "last_pushed_at": "2026-12-13T22:53:09.415Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
