@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**30** solved · 30 problems · 0 labs · 0 math · 0 intuition
+**31** solved · 31 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -22,6 +22,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Single Neuron](https://www.deep-ml.com/problems/24) | easy | 2026-11-22 | [solution](problems/0024-single-neuron) |
 | [Softmax Activation Function Implementation ](https://www.deep-ml.com/problems/23) | easy | 2026-11-22 | [solution](problems/0023-softmax-activation-function-implementation) |
 | [Average Gradients Across Replicas (DDP All-Reduce)](https://www.deep-ml.com/problems/1350) | medium | 2026-12-03 | [solution](problems/1350-average-gradients-across-replicas-ddp-all-reduce) |
+| [Binary Cross-Entropy from Logits](https://www.deep-ml.com/problems/1229) | medium | 2026-12-13 | [solution](problems/1229-binary-cross-entropy-from-logits) |
 | [Build Scaled Dot-Product Attention](https://www.deep-ml.com/problems/490) | medium | 2026-11-24 | [solution](problems/0490-build-scaled-dot-product-attention) |
 | [Contrastive Loss (InfoNCE / SimCLR-style)](https://www.deep-ml.com/problems/384) | medium | 2026-12-04 | [solution](problems/0384-contrastive-loss-infonce-simclr-style) |
 | [Dropout Layer](https://www.deep-ml.com/problems/151) | medium | 2026-11-24 | [solution](problems/0151-dropout-layer) |
