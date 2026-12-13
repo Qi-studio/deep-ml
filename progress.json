@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:53:10.219Z",
+  "generated_at": "2026-12-13T23:24:19.228Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -416,6 +416,19 @@
       "last_pushed_at": "2026-12-13T22:53:09.415Z",
       "language": "python",
       "lines": 28
+    },
+    "problem:1344": {
+      "kind": "problem",
+      "id": "1344",
+      "title": "Exponential Moving Average of Model Weights",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1344",
+      "path": "problems/1344-exponential-moving-average-of-model-weights",
+      "first_solved_at": "2026-12-13T23:24:18.125Z",
+      "last_pushed_at": "2026-12-13T23:24:18.125Z",
+      "language": "python",
+      "lines": 27
     }
   }
 }

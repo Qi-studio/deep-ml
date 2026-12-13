@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**32** solved · 32 problems · 0 labs · 0 math · 0 intuition
+**33** solved · 33 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -27,6 +27,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Capture Activations with Forward Hooks](https://www.deep-ml.com/problems/1340) | medium | 2026-12-13 | [solution](problems/1340-capture-activations-with-forward-hooks) |
 | [Contrastive Loss (InfoNCE / SimCLR-style)](https://www.deep-ml.com/problems/384) | medium | 2026-12-04 | [solution](problems/0384-contrastive-loss-infonce-simclr-style) |
 | [Dropout Layer](https://www.deep-ml.com/problems/151) | medium | 2026-11-24 | [solution](problems/0151-dropout-layer) |
+| [Exponential Moving Average of Model Weights](https://www.deep-ml.com/problems/1344) | medium | 2026-12-13 | [solution](problems/1344-exponential-moving-average-of-model-weights) |
 | [Gradient Accumulation Over Micro-Batches](https://www.deep-ml.com/problems/912) | medium | 2026-12-12 | [solution](problems/0912-gradient-accumulation-over-micro-batches) |
 | [Gradient Clipping by Norm](https://www.deep-ml.com/problems/909) | medium | 2026-12-11 | [solution](problems/0909-gradient-clipping-by-norm) |
 | [Implement Attention Sink Detection](https://www.deep-ml.com/problems/457) | medium | 2026-12-05 | [solution](problems/0457-implement-attention-sink-detection) |
