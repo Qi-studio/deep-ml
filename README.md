@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**34** solved · 34 problems · 0 labs · 0 math · 0 intuition
+**35** solved · 35 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -35,6 +35,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement Request Batching for Inference](https://www.deep-ml.com/problems/297) | medium | 2026-12-04 | [solution](problems/0297-implement-request-batching-for-inference) |
 | [Inference Head Pruning for Transformers](https://www.deep-ml.com/problems/233) | medium | 2026-12-05 | [solution](problems/0233-inference-head-pruning-for-transformers) |
 | [Knowledge Distillation Loss](https://www.deep-ml.com/problems/227) | medium | 2026-11-24 | [solution](problems/0227-knowledge-distillation-loss) |
+| [Looped Transformer Stack Forward Pass](https://www.deep-ml.com/problems/1387) | medium | 2026-12-14 | [solution](problems/1387-looped-transformer-stack-forward-pass) |
 | [LoRA: Low-Rank Adaptation Forward Pass](https://www.deep-ml.com/problems/222) | medium | 2026-11-23 | [solution](problems/0222-lora-low-rank-adaptation-forward-pass) |
 | [Mixed-Precision Forward with `autocast`](https://www.deep-ml.com/problems/911) | medium | 2026-12-12 | [solution](problems/0911-mixed-precision-forward-with-autocast) |
 | [Mixture of Experts Load Balancing Loss](https://www.deep-ml.com/problems/389) | medium | 2026-11-24 | [solution](problems/0389-mixture-of-experts-load-balancing-loss) |
