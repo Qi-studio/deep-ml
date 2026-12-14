@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**35** solved · 35 problems · 0 labs · 0 math · 0 intuition
+**36** solved · 36 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -39,6 +39,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [LoRA: Low-Rank Adaptation Forward Pass](https://www.deep-ml.com/problems/222) | medium | 2026-11-23 | [solution](problems/0222-lora-low-rank-adaptation-forward-pass) |
 | [Mixed-Precision Forward with `autocast`](https://www.deep-ml.com/problems/911) | medium | 2026-12-12 | [solution](problems/0911-mixed-precision-forward-with-autocast) |
 | [Mixture of Experts Load Balancing Loss](https://www.deep-ml.com/problems/389) | medium | 2026-11-24 | [solution](problems/0389-mixture-of-experts-load-balancing-loss) |
+| [nn.ModuleList vs a Plain Python List](https://www.deep-ml.com/problems/1341) | medium | 2026-12-14 | [solution](problems/1341-nn-modulelist-vs-a-plain-python-list) |
 | [QK-Norm (Query-Key Normalization)](https://www.deep-ml.com/problems/407) | medium | 2026-12-06 | [solution](problems/0407-qk-norm-query-key-normalization) |
 | [Simulate DDP All-Reduce Gradient Averaging](https://www.deep-ml.com/problems/1027) | medium | 2026-12-03 | [solution](problems/1027-simulate-ddp-all-reduce-gradient-averaging) |
 | [Sliding Window KV Cache Truncation](https://www.deep-ml.com/problems/1053) | medium | 2026-12-07 | [solution](problems/1053-sliding-window-kv-cache-truncation) |

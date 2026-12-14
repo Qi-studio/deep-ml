@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:46:01.366Z",
+  "generated_at": "2026-12-14T01:02:55.148Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -455,6 +455,19 @@
       "last_pushed_at": "2026-12-14T00:46:00.757Z",
       "language": "python",
       "lines": 35
+    },
+    "problem:1341": {
+      "kind": "problem",
+      "id": "1341",
+      "title": "nn.ModuleList vs a Plain Python List",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1341",
+      "path": "problems/1341-nn-modulelist-vs-a-plain-python-list",
+      "first_solved_at": "2026-12-14T01:02:54.204Z",
+      "last_pushed_at": "2026-12-14T01:02:54.204Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
