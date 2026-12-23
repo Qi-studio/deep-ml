@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:31:57.458Z",
+  "generated_at": "2026-12-23T07:46:31.622Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -546,6 +546,19 @@
       "last_pushed_at": "2026-12-23T07:31:56.676Z",
       "language": "python",
       "lines": 55
+    },
+    "problem:124": {
+      "kind": "problem",
+      "id": "124",
+      "title": "Implement the Noisy Top-K Gating Function",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/124",
+      "path": "problems/0124-implement-the-noisy-top-k-gating-function",
+      "first_solved_at": "2026-12-23T07:46:30.401Z",
+      "last_pushed_at": "2026-12-23T07:46:30.401Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
