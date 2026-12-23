@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**40** solved · 40 problems · 0 labs · 0 math · 0 intuition
+**41** solved · 41 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -45,6 +45,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [nn.ModuleList vs a Plain Python List](https://www.deep-ml.com/problems/1341) | medium | 2026-12-14 | [solution](problems/1341-nn-modulelist-vs-a-plain-python-list) |
 | [QK-Norm (Query-Key Normalization)](https://www.deep-ml.com/problems/407) | medium | 2026-12-06 | [solution](problems/0407-qk-norm-query-key-normalization) |
 | [Simulate DDP All-Reduce Gradient Averaging](https://www.deep-ml.com/problems/1027) | medium | 2026-12-03 | [solution](problems/1027-simulate-ddp-all-reduce-gradient-averaging) |
+| [Single Neuron with Backpropagation](https://www.deep-ml.com/problems/25) | medium | 2026-12-23 | [solution](problems/0025-single-neuron-with-backpropagation) |
 | [Sliding Window KV Cache Truncation](https://www.deep-ml.com/problems/1053) | medium | 2026-12-07 | [solution](problems/1053-sliding-window-kv-cache-truncation) |
 | [Sparse MoE Top-K Routing](https://www.deep-ml.com/problems/229) | medium | 2026-11-23 | [solution](problems/0229-sparse-moe-top-k-routing) |
 | [Temperature Decay Scheduler](https://www.deep-ml.com/problems/231) | medium | 2026-11-24 | [solution](problems/0231-temperature-decay-scheduler) |
