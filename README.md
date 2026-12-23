@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**39** solved · 39 problems · 0 labs · 0 math · 0 intuition
+**40** solved · 40 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -37,6 +37,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Inference Head Pruning for Transformers](https://www.deep-ml.com/problems/233) | medium | 2026-12-05 | [solution](problems/0233-inference-head-pruning-for-transformers) |
 | [Knowledge Distillation Loss](https://www.deep-ml.com/problems/227) | medium | 2026-11-24 | [solution](problems/0227-knowledge-distillation-loss) |
 | [KV Cache for Efficient Autoregressive Attention](https://www.deep-ml.com/problems/376) | medium | 2026-12-16 | [solution](problems/0376-kv-cache-for-efficient-autoregressive-attention) |
+| [Linear Evaluation Without a [cls] Token: Average-Pooled Patches, Last Layer or Last Four, Two Heads](https://www.deep-ml.com/problems/2921) | medium | 2026-12-23 | [solution](problems/2921-linear-evaluation-without-a-cls-token-average-pooled-patches-last-layer-or-last-four-two-heads) |
 | [Looped Transformer Stack Forward Pass](https://www.deep-ml.com/problems/1387) | medium | 2026-12-14 | [solution](problems/1387-looped-transformer-stack-forward-pass) |
 | [LoRA: Low-Rank Adaptation Forward Pass](https://www.deep-ml.com/problems/222) | medium | 2026-11-23 | [solution](problems/0222-lora-low-rank-adaptation-forward-pass) |
 | [Mixed-Precision Forward with `autocast`](https://www.deep-ml.com/problems/911) | medium | 2026-12-12 | [solution](problems/0911-mixed-precision-forward-with-autocast) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:24:35.513Z",
+  "generated_at": "2026-12-23T06:26:18.429Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -507,6 +507,19 @@
       "last_pushed_at": "2026-12-16T17:24:34.729Z",
       "language": "python",
       "lines": 36
+    },
+    "problem:2921": {
+      "kind": "problem",
+      "id": "2921",
+      "title": "Linear Evaluation Without a [cls] Token: Average-Pooled Patches, Last Layer or Last Four, Two Heads",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/2921",
+      "path": "problems/2921-linear-evaluation-without-a-cls-token-average-pooled-patches-last-layer-or-last-four-two-heads",
+      "first_solved_at": "2026-12-23T06:26:17.479Z",
+      "last_pushed_at": "2026-12-23T06:26:17.479Z",
+      "language": "python",
+      "lines": 35
     }
   }
 }
