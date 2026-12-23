@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**41** solved · 41 problems · 0 labs · 0 math · 0 intuition
+**42** solved · 42 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -34,6 +34,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement Attention Sink Detection](https://www.deep-ml.com/problems/457) | medium | 2026-12-05 | [solution](problems/0457-implement-attention-sink-detection) |
 | [Implement Batch Normalization for BCHW Input](https://www.deep-ml.com/problems/115) | medium | 2026-12-16 | [solution](problems/0115-implement-batch-normalization-for-bchw-input) |
 | [Implement Request Batching for Inference](https://www.deep-ml.com/problems/297) | medium | 2026-12-04 | [solution](problems/0297-implement-request-batching-for-inference) |
+| [Implementing Basic Autograd Operations](https://www.deep-ml.com/problems/26) | medium | 2026-12-23 | [solution](problems/0026-implementing-basic-autograd-operations) |
 | [Inference Head Pruning for Transformers](https://www.deep-ml.com/problems/233) | medium | 2026-12-05 | [solution](problems/0233-inference-head-pruning-for-transformers) |
 | [Knowledge Distillation Loss](https://www.deep-ml.com/problems/227) | medium | 2026-11-24 | [solution](problems/0227-knowledge-distillation-loss) |
 | [KV Cache for Efficient Autoregressive Attention](https://www.deep-ml.com/problems/376) | medium | 2026-12-16 | [solution](problems/0376-kv-cache-for-efficient-autoregressive-attention) |
