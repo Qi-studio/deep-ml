@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**45** solved · 45 problems · 0 labs · 0 math · 0 intuition
+**46** solved · 46 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -34,6 +34,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement Attention Sink Detection](https://www.deep-ml.com/problems/457) | medium | 2026-12-05 | [solution](problems/0457-implement-attention-sink-detection) |
 | [Implement Batch Normalization for BCHW Input](https://www.deep-ml.com/problems/115) | medium | 2026-12-16 | [solution](problems/0115-implement-batch-normalization-for-bchw-input) |
 | [Implement Group Normalization](https://www.deep-ml.com/problems/126) | medium | 2026-12-23 | [solution](problems/0126-implement-group-normalization) |
+| [Implement Masked Self-Attention](https://www.deep-ml.com/problems/107) | medium | 2026-12-23 | [solution](problems/0107-implement-masked-self-attention) |
 | [Implement Request Batching for Inference](https://www.deep-ml.com/problems/297) | medium | 2026-12-04 | [solution](problems/0297-implement-request-batching-for-inference) |
 | [Implement the Noisy Top-K Gating Function](https://www.deep-ml.com/problems/124) | medium | 2026-12-23 | [solution](problems/0124-implement-the-noisy-top-k-gating-function) |
 | [Implementing Basic Autograd Operations](https://www.deep-ml.com/problems/26) | medium | 2026-12-23 | [solution](problems/0026-implementing-basic-autograd-operations) |
