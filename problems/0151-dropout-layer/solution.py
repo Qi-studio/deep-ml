@@ -9,24 +9,19 @@ class DropoutLayer:
             self.mask: stores the dropout mask (initially None)
         """
         # Your code here
-        if not 0<=p<1:
-            raise ValueError("Dropout probability must be in [0, 1)")
+        if not 0<=p <1:
+            raise ValueError("dropout rate is out of bound")
         self.p = p
         self.mask = None
-        self.training = None
 
     def forward(self, x: torch.Tensor, training: bool = True) -> torch.Tensor:
         """Forward pass of the dropout layer.
         
         Generate a new mask on each training forward pass and store it in self.mask.
         """
-        # Your code here
-        self.training = training
         if training:
-            self.mask = (torch.rand_like(x) > self.p).to(x.dtype)
-            x = x * self.mask / (1 - self.p)
-        else:
-            self.mask = None
+            self.mask = torch.bernoulli(torch.full_like(x, 1 - self.p))
+            return x * self.mask / (1 - self.p)
         return x
 
     def backward(self, grad: torch.Tensor) -> torch.Tensor:
@@ -35,10 +30,6 @@ class DropoutLayer:
         Use the stored self.mask from the most recent forward pass.
         """
         # Your code here
-        if self.training is None:
-            raise ValueError("Must call forward() before backward()")
-
-        if self.mask is not None:
-            return grad * self.mask / (1 - self.p)
-        else:
-            return grad
+        if self.mask is None:
+            raise ValueError("Call forward first")
+        return grad * self.mask / (1 - self.p)
