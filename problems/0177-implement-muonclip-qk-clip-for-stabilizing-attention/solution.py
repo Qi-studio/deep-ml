@@ -8,7 +8,7 @@ def muonclip_qk_clip(W_q: torch.Tensor, W_k: torch.Tensor, x: torch.Tensor, t: f
     Q, K = x @ W_q.T, x @ W_k.T
     pre_clip_qk = Q @ K.transpose(-1, -2) / d_k ** 0.5
     max_score = torch.max(pre_clip_qk)
-    theta = min(1, t / max_score)
+    theta = torch.clamp(t / max_score, max = 1)
     clipped = True if t < max_score else False
     scale_q = theta ** alpha
     scale_k = theta ** ( 1- alpha)
