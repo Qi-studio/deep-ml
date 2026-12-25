@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**47** solved · 47 problems · 0 labs · 0 math · 0 intuition
+**48** solved · 48 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -33,6 +33,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Gradient Clipping by Norm](https://www.deep-ml.com/problems/909) | medium | 2026-12-11 | [solution](problems/0909-gradient-clipping-by-norm) |
 | [Implement Attention Sink Detection](https://www.deep-ml.com/problems/457) | medium | 2026-12-05 | [solution](problems/0457-implement-attention-sink-detection) |
 | [Implement Batch Normalization for BCHW Input](https://www.deep-ml.com/problems/115) | medium | 2026-12-16 | [solution](problems/0115-implement-batch-normalization-for-bchw-input) |
+| [Implement Gated Attention](https://www.deep-ml.com/problems/271) | medium | 2026-12-25 | [solution](problems/0271-implement-gated-attention) |
 | [Implement Group Normalization](https://www.deep-ml.com/problems/126) | medium | 2026-12-23 | [solution](problems/0126-implement-group-normalization) |
 | [Implement Masked Self-Attention](https://www.deep-ml.com/problems/107) | medium | 2026-12-23 | [solution](problems/0107-implement-masked-self-attention) |
 | [Implement MuonClip (qk-clip) for Stabilizing Attention](https://www.deep-ml.com/problems/177) | medium | 2026-12-25 | [solution](problems/0177-implement-muonclip-qk-clip-for-stabilizing-attention) |
