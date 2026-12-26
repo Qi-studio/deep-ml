@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**48** solved · 48 problems · 0 labs · 0 math · 0 intuition
+**49** solved · 49 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -24,6 +24,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Average Gradients Across Replicas (DDP All-Reduce)](https://www.deep-ml.com/problems/1350) | medium | 2026-12-03 | [solution](problems/1350-average-gradients-across-replicas-ddp-all-reduce) |
 | [Binary Cross-Entropy from Logits](https://www.deep-ml.com/problems/1229) | medium | 2026-12-13 | [solution](problems/1229-binary-cross-entropy-from-logits) |
 | [Build Scaled Dot-Product Attention](https://www.deep-ml.com/problems/490) | medium | 2026-11-24 | [solution](problems/0490-build-scaled-dot-product-attention) |
+| [Calculate Number of Parameters in Neural Network](https://www.deep-ml.com/problems/291) | medium | 2026-12-26 | [solution](problems/0291-calculate-number-of-parameters-in-neural-network) |
 | [Capture Activations with Forward Hooks](https://www.deep-ml.com/problems/1340) | medium | 2026-12-13 | [solution](problems/1340-capture-activations-with-forward-hooks) |
 | [Contrastive Loss (InfoNCE / SimCLR-style)](https://www.deep-ml.com/problems/384) | medium | 2026-12-04 | [solution](problems/0384-contrastive-loss-infonce-simclr-style) |
 | [Dropout in Train vs Eval Mode](https://www.deep-ml.com/problems/1230) | medium | 2026-12-14 | [solution](problems/1230-dropout-in-train-vs-eval-mode) |
