@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**50** solved · 50 problems · 0 labs · 0 math · 0 intuition
+**51** solved · 51 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -35,6 +35,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Gradient Clipping by Norm](https://www.deep-ml.com/problems/909) | medium | 2026-12-11 | [solution](problems/0909-gradient-clipping-by-norm) |
 | [Implement Attention Sink Detection](https://www.deep-ml.com/problems/457) | medium | 2026-12-05 | [solution](problems/0457-implement-attention-sink-detection) |
 | [Implement Batch Normalization for BCHW Input](https://www.deep-ml.com/problems/115) | medium | 2026-12-16 | [solution](problems/0115-implement-batch-normalization-for-bchw-input) |
+| [Implement DDPM Reverse Sampling Step](https://www.deep-ml.com/problems/396) | medium | 2026-12-26 | [solution](problems/0396-implement-ddpm-reverse-sampling-step) |
 | [Implement Gated Attention](https://www.deep-ml.com/problems/271) | medium | 2026-12-25 | [solution](problems/0271-implement-gated-attention) |
 | [Implement Group Normalization](https://www.deep-ml.com/problems/126) | medium | 2026-12-23 | [solution](problems/0126-implement-group-normalization) |
 | [Implement Masked Self-Attention](https://www.deep-ml.com/problems/107) | medium | 2026-12-23 | [solution](problems/0107-implement-masked-self-attention) |

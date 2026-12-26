@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:27:18.724Z",
+  "generated_at": "2026-12-26T23:54:24.704Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -650,6 +650,19 @@
       "last_pushed_at": "2026-12-26T22:27:17.721Z",
       "language": "python",
       "lines": 30
+    },
+    "problem:396": {
+      "kind": "problem",
+      "id": "396",
+      "title": "Implement DDPM Reverse Sampling Step",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/396",
+      "path": "problems/0396-implement-ddpm-reverse-sampling-step",
+      "first_solved_at": "2026-12-26T23:54:23.985Z",
+      "last_pushed_at": "2026-12-26T23:54:23.985Z",
+      "language": "python",
+      "lines": 32
     }
   }
 }
