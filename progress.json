@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:54:09.989Z",
+  "generated_at": "2026-12-28T19:14:12.089Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -689,6 +689,19 @@
       "last_pushed_at": "2026-12-28T17:54:08.580Z",
       "language": "python",
       "lines": 55
+    },
+    "problem:2635": {
+      "kind": "problem",
+      "id": "2635",
+      "title": "CLIP's Objective: Symmetric Cross-Entropy With a Learned, Clipped Temperature",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2635",
+      "path": "problems/2635-clip-s-objective-symmetric-cross-entropy-with-a-learned-clipped-temperature",
+      "first_solved_at": "2026-12-28T19:14:11.341Z",
+      "last_pushed_at": "2026-12-28T19:14:11.341Z",
+      "language": "python",
+      "lines": 68
     }
   }
 }

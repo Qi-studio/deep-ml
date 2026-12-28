@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**53** solved · 53 problems · 0 labs · 0 math · 0 intuition
+**54** solved · 54 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -26,6 +26,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Build Scaled Dot-Product Attention](https://www.deep-ml.com/problems/490) | medium | 2026-11-24 | [solution](problems/0490-build-scaled-dot-product-attention) |
 | [Calculate Number of Parameters in Neural Network](https://www.deep-ml.com/problems/291) | medium | 2026-12-26 | [solution](problems/0291-calculate-number-of-parameters-in-neural-network) |
 | [Capture Activations with Forward Hooks](https://www.deep-ml.com/problems/1340) | medium | 2026-12-13 | [solution](problems/1340-capture-activations-with-forward-hooks) |
+| [CLIP's Objective: Symmetric Cross-Entropy With a Learned, Clipped Temperature](https://www.deep-ml.com/problems/2635) | medium | 2026-12-28 | [solution](problems/2635-clip-s-objective-symmetric-cross-entropy-with-a-learned-clipped-temperature) |
 | [CLIP's Two Pooling Steps: Attention Pooling for the ResNet and the [EOS] Text Feature](https://www.deep-ml.com/problems/2636) | medium | 2026-12-28 | [solution](problems/2636-clip-s-two-pooling-steps-attention-pooling-for-the-resnet-and-the-eos-text-feature) |
 | [Contrastive Loss (InfoNCE / SimCLR-style)](https://www.deep-ml.com/problems/384) | medium | 2026-12-04 | [solution](problems/0384-contrastive-loss-infonce-simclr-style) |
 | [DDPM Noise Schedule (Linear Beta Schedule)](https://www.deep-ml.com/problems/395) | medium | 2026-12-26 | [solution](problems/0395-ddpm-noise-schedule-linear-beta-schedule) |
