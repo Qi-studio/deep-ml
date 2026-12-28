@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:49:14.081Z",
+  "generated_at": "2026-12-28T17:54:09.989Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -676,6 +676,19 @@
       "last_pushed_at": "2026-12-27T06:49:13.122Z",
       "language": "python",
       "lines": 34
+    },
+    "problem:2636": {
+      "kind": "problem",
+      "id": "2636",
+      "title": "CLIP's Two Pooling Steps: Attention Pooling for the ResNet and the [EOS] Text Feature",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2636",
+      "path": "problems/2636-clip-s-two-pooling-steps-attention-pooling-for-the-resnet-and-the-eos-text-feature",
+      "first_solved_at": "2026-12-28T17:54:08.580Z",
+      "last_pushed_at": "2026-12-28T17:54:08.580Z",
+      "language": "python",
+      "lines": 55
     }
   }
 }
