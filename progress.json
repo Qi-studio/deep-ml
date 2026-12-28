@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:23:42.707Z",
+  "generated_at": "2026-12-28T23:14:54.435Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -712,9 +712,9 @@
       "url": "https://www.deep-ml.com/problems/2659",
       "path": "problems/2659-latent-diffusion-s-first-stage-latent-shapes-the-kl-regularized-sample-and-the-vq-layer-in-the-decoder",
       "first_solved_at": "2026-12-28T22:23:42.028Z",
-      "last_pushed_at": "2026-12-28T22:23:42.028Z",
+      "last_pushed_at": "2026-12-28T23:14:53.709Z",
       "language": "python",
-      "lines": 39
+      "lines": 40
     }
   }
 }

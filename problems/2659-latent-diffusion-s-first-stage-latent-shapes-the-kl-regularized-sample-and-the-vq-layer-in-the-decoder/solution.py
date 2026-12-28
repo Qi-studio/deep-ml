@@ -26,8 +26,9 @@ def vq_first_layer(z, codebook):
     B, C, H, W = z.shape
     vectors = z.transpose(0, 2, 3, 1).reshape(-1, C)
 
-    diff = vectors[:, None, :] - codebook[None, :, :]
-    distances = np.sum(diff ** 2, axis = -1)
+    # diff = vectors[:, None, :] - codebook[None, :, :]
+    # distances = np.sum(diff ** 2, axis = -1)
+    distances = np.sum(vectors ** 2, axis = -1, keepdims = True) + np.sum(codebook ** 2, axis = -1)[None,:] - 2 * vectors @ codebook.T
 
     idx = np.argmin(distances, axis = -1)
     z_q = codebook[idx]
