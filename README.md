@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**54** solved · 54 problems · 0 labs · 0 math · 0 intuition
+**55** solved · 55 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -50,6 +50,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Instance Normalization (IN) Implementation](https://www.deep-ml.com/problems/143) | medium | 2026-12-23 | [solution](problems/0143-instance-normalization-in-implementation) |
 | [Knowledge Distillation Loss](https://www.deep-ml.com/problems/227) | medium | 2026-11-24 | [solution](problems/0227-knowledge-distillation-loss) |
 | [KV Cache for Efficient Autoregressive Attention](https://www.deep-ml.com/problems/376) | medium | 2026-12-16 | [solution](problems/0376-kv-cache-for-efficient-autoregressive-attention) |
+| [Latent Diffusion's First Stage: Latent Shapes, the KL-Regularized Sample and the VQ Layer in the Decoder](https://www.deep-ml.com/problems/2659) | medium | 2026-12-28 | [solution](problems/2659-latent-diffusion-s-first-stage-latent-shapes-the-kl-regularized-sample-and-the-vq-layer-in-the-decoder) |
 | [Linear Evaluation Without a [cls] Token: Average-Pooled Patches, Last Layer or Last Four, Two Heads](https://www.deep-ml.com/problems/2921) | medium | 2026-12-23 | [solution](problems/2921-linear-evaluation-without-a-cls-token-average-pooled-patches-last-layer-or-last-four-two-heads) |
 | [Looped Transformer Stack Forward Pass](https://www.deep-ml.com/problems/1387) | medium | 2026-12-14 | [solution](problems/1387-looped-transformer-stack-forward-pass) |
 | [LoRA: Low-Rank Adaptation Forward Pass](https://www.deep-ml.com/problems/222) | medium | 2026-11-23 | [solution](problems/0222-lora-low-rank-adaptation-forward-pass) |

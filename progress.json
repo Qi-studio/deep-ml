@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:14:12.089Z",
+  "generated_at": "2026-12-28T22:23:42.707Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -702,6 +702,19 @@
       "last_pushed_at": "2026-12-28T19:14:11.341Z",
       "language": "python",
       "lines": 68
+    },
+    "problem:2659": {
+      "kind": "problem",
+      "id": "2659",
+      "title": "Latent Diffusion's First Stage: Latent Shapes, the KL-Regularized Sample and the VQ Layer in the Decoder",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2659",
+      "path": "problems/2659-latent-diffusion-s-first-stage-latent-shapes-the-kl-regularized-sample-and-the-vq-layer-in-the-decoder",
+      "first_solved_at": "2026-12-28T22:23:42.028Z",
+      "last_pushed_at": "2026-12-28T22:23:42.028Z",
+      "language": "python",
+      "lines": 39
     }
   }
 }
