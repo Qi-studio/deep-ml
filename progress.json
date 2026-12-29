@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:28:37.129Z",
+  "generated_at": "2026-12-29T23:59:04.545Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -754,6 +754,19 @@
       "last_pushed_at": "2026-12-29T23:28:36.337Z",
       "language": "python",
       "lines": 41
+    },
+    "problem:2787": {
+      "kind": "problem",
+      "id": "2787",
+      "title": "Five Places to Put a Gate in an Attention Layer",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2787",
+      "path": "problems/2787-five-places-to-put-a-gate-in-an-attention-layer",
+      "first_solved_at": "2026-12-29T23:59:03.890Z",
+      "last_pushed_at": "2026-12-29T23:59:03.890Z",
+      "language": "python",
+      "lines": 45
     }
   }
 }
