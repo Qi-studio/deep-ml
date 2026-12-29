@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:14:54.435Z",
+  "generated_at": "2026-12-29T18:52:32.235Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -715,6 +715,19 @@
       "last_pushed_at": "2026-12-28T23:14:53.709Z",
       "language": "python",
       "lines": 40
+    },
+    "problem:2823": {
+      "kind": "problem",
+      "id": "2823",
+      "title": "Mixtral's Sparse MoE Block: Top-2 Routing Over SwiGLU Experts, Computed Only Where Routed",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2823",
+      "path": "problems/2823-mixtral-s-sparse-moe-block-top-2-routing-over-swiglu-experts-computed-only-where-routed",
+      "first_solved_at": "2026-12-29T18:52:31.062Z",
+      "last_pushed_at": "2026-12-29T18:52:31.062Z",
+      "language": "python",
+      "lines": 47
     }
   }
 }

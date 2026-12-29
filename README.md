@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**55** solved · 55 problems · 0 labs · 0 math · 0 intuition
+**56** solved · 56 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -55,6 +55,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Looped Transformer Stack Forward Pass](https://www.deep-ml.com/problems/1387) | medium | 2026-12-14 | [solution](problems/1387-looped-transformer-stack-forward-pass) |
 | [LoRA: Low-Rank Adaptation Forward Pass](https://www.deep-ml.com/problems/222) | medium | 2026-11-23 | [solution](problems/0222-lora-low-rank-adaptation-forward-pass) |
 | [Mixed-Precision Forward with `autocast`](https://www.deep-ml.com/problems/911) | medium | 2026-12-12 | [solution](problems/0911-mixed-precision-forward-with-autocast) |
+| [Mixtral's Sparse MoE Block: Top-2 Routing Over SwiGLU Experts, Computed Only Where Routed](https://www.deep-ml.com/problems/2823) | medium | 2026-12-29 | [solution](problems/2823-mixtral-s-sparse-moe-block-top-2-routing-over-swiglu-experts-computed-only-where-routed) |
 | [Mixture of Experts Load Balancing Loss](https://www.deep-ml.com/problems/389) | medium | 2026-11-24 | [solution](problems/0389-mixture-of-experts-load-balancing-loss) |
 | [nn.ModuleList vs a Plain Python List](https://www.deep-ml.com/problems/1341) | medium | 2026-12-14 | [solution](problems/1341-nn-modulelist-vs-a-plain-python-list) |
 | [QK-Norm (Query-Key Normalization)](https://www.deep-ml.com/problems/407) | medium | 2026-12-06 | [solution](problems/0407-qk-norm-query-key-normalization) |
