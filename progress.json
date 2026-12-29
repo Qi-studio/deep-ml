@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:38:10.520Z",
+  "generated_at": "2026-12-29T23:28:37.129Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -741,6 +741,19 @@
       "last_pushed_at": "2026-12-29T22:38:09.916Z",
       "language": "python",
       "lines": 47
+    },
+    "problem:2786": {
+      "kind": "problem",
+      "id": "2786",
+      "title": "Gated Attention: A Sigmoid Gate on Each Head's Attention Output",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2786",
+      "path": "problems/2786-gated-attention-a-sigmoid-gate-on-each-head-s-attention-output",
+      "first_solved_at": "2026-12-29T23:28:36.337Z",
+      "last_pushed_at": "2026-12-29T23:28:36.337Z",
+      "language": "python",
+      "lines": 41
     }
   }
 }
