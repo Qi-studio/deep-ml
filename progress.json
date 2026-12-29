@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:52:32.235Z",
+  "generated_at": "2026-12-29T22:38:10.520Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -726,6 +726,19 @@
       "path": "problems/2823-mixtral-s-sparse-moe-block-top-2-routing-over-swiglu-experts-computed-only-where-routed",
       "first_solved_at": "2026-12-29T18:52:31.062Z",
       "last_pushed_at": "2026-12-29T18:52:31.062Z",
+      "language": "python",
+      "lines": 47
+    },
+    "problem:2822": {
+      "kind": "problem",
+      "id": "2822",
+      "title": "FP8 GEMM Accumulation in DeepSeek-V3: a 14-Bit Running Sum Against Promotion to FP32 Every N_C Products",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2822",
+      "path": "problems/2822-fp8-gemm-accumulation-in-deepseek-v3-a-14-bit-running-sum-against-promotion-to-fp32-every-n-c-products",
+      "first_solved_at": "2026-12-29T22:38:09.916Z",
+      "last_pushed_at": "2026-12-29T22:38:09.916Z",
       "language": "python",
       "lines": 47
     }
