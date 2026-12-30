@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**63** solved · 63 problems · 0 labs · 0 math · 0 intuition
+**64** solved · 64 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -54,6 +54,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implementing Basic Autograd Operations](https://www.deep-ml.com/problems/26) | medium | 2026-12-23 | [solution](problems/0026-implementing-basic-autograd-operations) |
 | [Inference Head Pruning for Transformers](https://www.deep-ml.com/problems/233) | medium | 2026-12-05 | [solution](problems/0233-inference-head-pruning-for-transformers) |
 | [Instance Normalization (IN) Implementation](https://www.deep-ml.com/problems/143) | medium | 2026-12-23 | [solution](problems/0143-instance-normalization-in-implementation) |
+| [K-Means Clustering](https://www.deep-ml.com/problems/17) | medium | 2026-12-30 | [solution](problems/0017-k-means-clustering) |
 | [Knowledge Distillation Loss](https://www.deep-ml.com/problems/227) | medium | 2026-11-24 | [solution](problems/0227-knowledge-distillation-loss) |
 | [KV Cache for Efficient Autoregressive Attention](https://www.deep-ml.com/problems/376) | medium | 2026-12-16 | [solution](problems/0376-kv-cache-for-efficient-autoregressive-attention) |
 | [Latent Diffusion's First Stage: Latent Shapes, the KL-Regularized Sample and the VQ Layer in the Decoder](https://www.deep-ml.com/problems/2659) | medium | 2026-12-28 | [solution](problems/2659-latent-diffusion-s-first-stage-latent-shapes-the-kl-regularized-sample-and-the-vq-layer-in-the-decoder) |
