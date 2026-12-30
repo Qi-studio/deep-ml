@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:59:04.545Z",
+  "generated_at": "2026-12-30T01:19:42.055Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -767,6 +767,19 @@
       "last_pushed_at": "2026-12-29T23:59:03.890Z",
       "language": "python",
       "lines": 45
+    },
+    "problem:2788": {
+      "kind": "problem",
+      "id": "2788",
+      "title": "A Non-Linearity Between the Value and Output Matrices of an Attention Head",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2788",
+      "path": "problems/2788-a-non-linearity-between-the-value-and-output-matrices-of-an-attention-head",
+      "first_solved_at": "2026-12-30T01:19:41.336Z",
+      "last_pushed_at": "2026-12-30T01:19:41.336Z",
+      "language": "python",
+      "lines": 37
     }
   }
 }
