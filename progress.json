@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T01:19:42.055Z",
+  "generated_at": "2026-12-30T07:10:28.989Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -780,6 +780,19 @@
       "last_pushed_at": "2026-12-30T01:19:41.336Z",
       "language": "python",
       "lines": 37
+    },
+    "problem:1664": {
+      "kind": "problem",
+      "id": "1664",
+      "title": "The Fixed Log-Softmax and Softmax",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1664",
+      "path": "problems/1664-the-fixed-log-softmax-and-softmax",
+      "first_solved_at": "2026-12-30T07:10:24.844Z",
+      "last_pushed_at": "2026-12-30T07:10:24.844Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
