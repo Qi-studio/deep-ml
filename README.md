@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**61** solved · 61 problems · 0 labs · 0 math · 0 intuition
+**62** solved · 62 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -40,6 +40,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Gated Attention: A Sigmoid Gate on Each Head's Attention Output](https://www.deep-ml.com/problems/2786) | medium | 2026-12-29 | [solution](problems/2786-gated-attention-a-sigmoid-gate-on-each-head-s-attention-output) |
 | [Gradient Accumulation Over Micro-Batches](https://www.deep-ml.com/problems/912) | medium | 2026-12-12 | [solution](problems/0912-gradient-accumulation-over-micro-batches) |
 | [Gradient Clipping by Norm](https://www.deep-ml.com/problems/909) | medium | 2026-12-11 | [solution](problems/0909-gradient-clipping-by-norm) |
+| [Implement Adam Optimization Algorithm](https://www.deep-ml.com/problems/49) | medium | 2026-12-30 | [solution](problems/0049-implement-adam-optimization-algorithm) |
 | [Implement Attention Sink Detection](https://www.deep-ml.com/problems/457) | medium | 2026-12-05 | [solution](problems/0457-implement-attention-sink-detection) |
 | [Implement Batch Normalization for BCHW Input](https://www.deep-ml.com/problems/115) | medium | 2026-12-16 | [solution](problems/0115-implement-batch-normalization-for-bchw-input) |
 | [Implement DDPM Reverse Sampling Step](https://www.deep-ml.com/problems/396) | medium | 2026-12-26 | [solution](problems/0396-implement-ddpm-reverse-sampling-step) |
