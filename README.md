@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**64** solved · 64 problems · 0 labs · 0 math · 0 intuition
+**65** solved · 65 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -64,6 +64,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Mixed-Precision Forward with `autocast`](https://www.deep-ml.com/problems/911) | medium | 2026-12-12 | [solution](problems/0911-mixed-precision-forward-with-autocast) |
 | [Mixtral's Sparse MoE Block: Top-2 Routing Over SwiGLU Experts, Computed Only Where Routed](https://www.deep-ml.com/problems/2823) | medium | 2026-12-29 | [solution](problems/2823-mixtral-s-sparse-moe-block-top-2-routing-over-swiglu-experts-computed-only-where-routed) |
 | [Mixture of Experts Load Balancing Loss](https://www.deep-ml.com/problems/389) | medium | 2026-11-24 | [solution](problems/0389-mixture-of-experts-load-balancing-loss) |
+| [MMLU Log-Probability Scoring](https://www.deep-ml.com/problems/316) | medium | 2027-01-02 | [solution](problems/0316-mmlu-log-probability-scoring) |
 | [nn.ModuleList vs a Plain Python List](https://www.deep-ml.com/problems/1341) | medium | 2026-12-14 | [solution](problems/1341-nn-modulelist-vs-a-plain-python-list) |
 | [QK-Norm (Query-Key Normalization)](https://www.deep-ml.com/problems/407) | medium | 2026-12-06 | [solution](problems/0407-qk-norm-query-key-normalization) |
 | [Simulate DDP All-Reduce Gradient Averaging](https://www.deep-ml.com/problems/1027) | medium | 2026-12-03 | [solution](problems/1027-simulate-ddp-all-reduce-gradient-averaging) |
