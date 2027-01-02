@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:42:18.894Z",
+  "generated_at": "2027-01-02T08:26:30.922Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -858,6 +858,19 @@
       "last_pushed_at": "2027-01-02T07:42:17.936Z",
       "language": "python",
       "lines": 28
+    },
+    "problem:383": {
+      "kind": "problem",
+      "id": "383",
+      "title": "Top-p (Nucleus) Sampling",
+      "difficulty": "medium",
+      "category": "LLM",
+      "url": "https://www.deep-ml.com/problems/383",
+      "path": "problems/0383-top-p-nucleus-sampling",
+      "first_solved_at": "2027-01-02T08:26:30.255Z",
+      "last_pushed_at": "2027-01-02T08:26:30.255Z",
+      "language": "python",
+      "lines": 27
     }
   }
 }
