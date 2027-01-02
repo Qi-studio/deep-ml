@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:26:30.922Z",
+  "generated_at": "2027-01-02T08:26:45.977Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -868,7 +868,7 @@
       "url": "https://www.deep-ml.com/problems/383",
       "path": "problems/0383-top-p-nucleus-sampling",
       "first_solved_at": "2027-01-02T08:26:30.255Z",
-      "last_pushed_at": "2027-01-02T08:26:30.255Z",
+      "last_pushed_at": "2027-01-02T08:26:45.091Z",
       "language": "python",
       "lines": 27
     }
