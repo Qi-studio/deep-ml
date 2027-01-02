@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:06:44.181Z",
+  "generated_at": "2027-01-02T07:42:18.894Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -845,6 +845,19 @@
       "last_pushed_at": "2027-01-02T07:06:43.223Z",
       "language": "python",
       "lines": 30
+    },
+    "problem:2006": {
+      "kind": "problem",
+      "id": "2006",
+      "title": "R1-Zero's Template and Format Reward",
+      "difficulty": "easy",
+      "category": "LLM",
+      "url": "https://www.deep-ml.com/problems/2006",
+      "path": "problems/2006-r1-zero-s-template-and-format-reward",
+      "first_solved_at": "2027-01-02T07:42:17.936Z",
+      "last_pushed_at": "2027-01-02T07:42:17.936Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
